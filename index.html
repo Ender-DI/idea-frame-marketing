@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Idea-Frame.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+        font-family: "Cormorant Garamond", serif;
+        font-optical-sizing: auto;
+        font-weight: 300;
+        font-style: normal;
+        background-color: rgba(59, 60, 81, 0.75);
+      }
+
+      .header img {
+        width: 100%;
+        display: block;
+      }
+
+      .prompt {
+        display: block;
+        background-color: rgba(247, 233, 214, 1);
+        text-align: center;
+        border-bottom: 1px solid rgba(58, 60, 81, 0.45);
+      }
+
+      @media (max-width: 699px) {
+        .prompt {
+          font-size: 2rem;
+          padding: 1em;
+        }
+      }
+
+      @media (min-width: 700px) and (max-width: 1000px) {
+        .prompt {
+          font-size: 3rem;
+          padding: 1em;
+        }
+      }
+
+      @media (min-width: 1001px) {
+        .prompt {
+          font-size: 4rem;
+          padding: 1em;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header"><img src="assets/header_1200px.jpg" /></div>
+      <div class="prompt">
+        Bringing your ideas to light.<br />
+        What's your IF?
+      </div>
+    </div>
+  </body>
+</html>
